@@ -15,7 +15,7 @@ app = Flask(__name__)
 CORS(app)
 
 # Gemini API Key configuration
-genai.configure(api_key="AIzaSyCdnJg2pG_jQzcKP8td5PE44kTlNRqO0jg")
+genai.configure(api_key="LLM_API_KEY")
 
 # Embedding model
 embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
